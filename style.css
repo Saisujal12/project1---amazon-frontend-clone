@@ -1,0 +1,319 @@
+*
+{
+    margin:0;
+    font-family: Arial;
+}
+.navbar
+{
+    border:2px;
+    height:60px;
+    width:100%;
+    color:white;
+    background-color: #0f1111;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.nav-logo
+{
+    height: 60px;
+    width:100px;
+    display:flex;
+}
+.logo 
+{
+    height:60px;
+    width:100px;
+    background-image: url("logo.jpg");
+    background-size: cover;
+}
+.logo:hover{
+    border: 2px solid rgb(203, 147, 16);
+}
+.nav-address
+{
+    padding-top: 10px;
+}
+.add-icon
+{
+    display: flex;
+    align-items: center;
+}
+.one
+{
+    font-size: 13px;
+    padding-left: 25px;
+}
+.two
+{
+    padding-left: 5px;
+}
+.nav-address:hover{
+    border: 2px solid white;
+}
+.searchbar
+{
+    display:flex;
+    align-items: center;
+}
+.nav-search
+{
+    display:flex;
+    justify-content: space-evenly;
+    width:620px;
+    height: 40px;
+    
+}
+.boxone
+{
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+}
+.boxtwo
+{
+width:100%;
+font-size: 1rem;
+border:none;
+}
+.searchicon
+{
+    width:45px;
+    background-color: rgb(203, 147, 16);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.searchicon:hover{
+    border: 2px solid red;
+}
+.boxone:hover{
+    border: 2px solid red;
+}
+.boxtwo:hover{
+    border: 2px solid red;
+}
+.nav-return
+{
+   display: flex;
+   align-items: center;
+}
+.return{
+    font-size: 12px;
+}
+.nav-return-inside:hover{
+    border: 2px solid white;
+}
+.nav-account
+{
+    display: flex;
+    align-items: center;
+}
+.account-logo
+{
+    display:flex;
+}
+.account{
+    padding-left: 5px;
+}
+.your
+{
+    font-size:  13px;
+    padding-left: 20px;
+}
+.nav-account-inside:hover
+{
+    border:2px solid white;
+}
+.nav2-bar
+{
+    color:white;
+    border:2px;
+    height: 40px;
+    width:100%;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-around;
+}
+.nav2-all
+{
+    width:60px;
+    display: flex;
+    align-items: center;
+}
+.all{
+    padding-left: 5px;
+}
+.nav2-all:hover{
+    border: 2px solid white;
+}
+.nav2-deals
+{
+    display:flex;
+    align-items: center;
+    width:100px;
+}
+.nav2-deals:hover{
+    border: 2px solid white;
+}
+.nav2-pay
+{
+    display:flex;
+    align-items: center;
+    width:100px;
+}
+.nav2-pay:hover{
+    border: 2px solid white;
+}
+.nav2-buyagain
+{
+    display:flex;
+    align-items: center;
+    width: 90px;
+}
+.nav2-buyagain:hover{
+    border: 2px solid white;
+}
+.nav2-keep
+{
+    display:flex;
+    align-items: center;
+    width: 150px;
+}
+.nav2-keep:hover{
+    border: 2px solid white;
+}
+.nav2-history
+{
+    display:flex;
+    width: 120px;
+    align-items: center;
+
+}
+.browsing
+{
+    padding-left: 35px;
+}
+.nav2-history:hover{
+    border: 2px solid white;
+}
+.republic
+{
+    height: 240px;
+    width:100%;
+    border: 2px solid rgb(29, 25, 25);
+    background-image: url("republic\ 2.jpg");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+
+}
+.main-one
+{
+    display: flex;
+    height:100px;
+    background-color: white;
+    color:#0f1111;
+}
+.main-two
+{
+    height:300px;
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.offer
+{
+    width:49px;
+    border-radius:4px;
+    background: red;
+    color:white;
+}
+.offer2
+{
+    width:55px;
+    border-radius:4px;
+    background: red;
+    color:white;
+}
+.main-three
+{
+    height:300px;
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.offer3
+{
+width:60px;
+border-radius:4px;
+background: red;
+color:white;
+}
+.main-two-pic2
+{
+    padding-top: 60px ;
+}
+.fo{
+    background-color: white;
+    border:none;
+    font-size: 16px;
+}
+.fo:hover{
+    background-color: white;
+    border:none;
+    color:rgb(203, 147, 16);
+}
+.footer1
+{
+    width:100%;
+    height: 50px;
+    background-color: #232f3e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #323f53;;
+}
+.footer-back
+{
+    text-decoration:none;
+    color: #ffffff;
+}
+.footer1:hover
+{
+    background-color: #323f53;
+}
+.footer2
+{
+    width:100%;
+    height: 400px;
+    background-color: #232f3e ;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+}
+.footer2-inside1
+{
+    width: 105px;
+}
+.link
+{
+    color: white;
+    text-decoration: none;
+    padding-top:5px;
+}
+.footer2-inside2
+{
+    width: 105px;
+}
+.link:hover{
+    text-decoration: underline;
+
+}
+
